@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caos Criativo — CV Profissional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --cream: #FAF8F4;
+  --white: #FFFDFB;
+  --ink: #1A1814;
+  --ink-2: #2E2B26;
+  --ink-light: #6B6560;
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --gold-pale: #F5EDD5;
+  --border: #E8E3DB;
+  --border-s: #D4CCC0;
+  --green: #2C4A3E;
+  --green-l: #3D6557;
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--white);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; width: 100%; z-index: 100;
+  padding: 0 64px; height: 66px;
+  display: flex; justify-content: space-between; align-items: center;
+  background: rgba(255,253,251,0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+}
+.logo { display: flex; align-items: center; gap: 11px; text-decoration: none; }
+.logo-mark {
+  width: 34px; height: 34px; border-radius: 7px;
+  background: var(--ink);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: .78rem; font-weight: 700; color: var(--gold-light);
+}
+.logo-name { font-family: 'Playfair Display', serif; font-size: .96rem; font-weight: 700; color: var(--ink); }
+.logo-name span {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .55rem; font-weight: 400; color: var(--ink-light);
+  letter-spacing: 2.5px; text-transform: uppercase; margin-top: 1px;
+}
+nav ul { list-style: none; display: flex; gap: 34px; align-items: center; }
+nav ul a { color: var(--ink-light); text-decoration: none; font-size: .77rem; transition: color .2s; }
+nav ul a:hover { color: var(--ink); }
+.nav-btn {
+  background: var(--ink) !important; color: var(--white) !important;
+  padding: 8px 20px !important; border-radius: 6px;
+  font-size: .74rem !important; font-weight: 500 !important;
+  letter-spacing: .2px !important; transition: background .2s !important;
+}
+.nav-btn:hover { background: var(--green) !important; color: var(--white) !important; }
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; padding: 120px 40px 90px;
+  background: var(--cream); position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -5%, rgba(201,168,76,0.13) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 35% at 85% 85%, rgba(44,74,62,0.07) 0%, transparent 55%);
+  pointer-events: none;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 9px;
+  background: var(--white); border: 1px solid var(--border-s);
+  padding: 6px 18px; border-radius: 100px;
+  font-size: .66rem; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--ink-light); margin-bottom: 36px; position: relative;
+}
+.hero-badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  font-weight: 900; line-height: 1.07; letter-spacing: -1.5px;
+  margin-bottom: 22px; max-width: 800px;
+  color: var(--ink); position: relative;
+}
+.hero h1 em { font-style: italic; color: var(--green); }
+.hero-sub {
+  max-width: 490px; color: var(--ink-light);
+  font-size: .9rem; line-height: 1.82;
+  margin-bottom: 46px; position: relative;
+}
+.hero-btns { display: flex; gap: 11px; flex-wrap: wrap; justify-content: center; position: relative; }
+.btn-dark {
+  background: var(--ink); color: var(--white);
+  padding: 13px 32px; border-radius: 6px;
+  font-size: .86rem; font-weight: 500;
+  text-decoration: none; border: none; cursor: pointer;
+  transition: background .2s, transform .15s; display: inline-block;
+  font-family: 'DM Sans', sans-serif;
+}
+.btn-dark:hover { background: var(--green); transform: translateY(-1px); }
+.btn-out {
+  background: transparent; color: var(--ink);
+  padding: 13px 32px; border-radius: 6px;
+  font-size: .86rem; font-weight: 500;
+  text-decoration: none; border: 1.5px solid var(--border-s);
+  transition: border-color .2s; display: inline-block;
+}
+.btn-out:hover { border-color: var(--ink); }
+
+/* STATS */
+.stats-bar {
+  background: var(--ink); padding: 38px 64px;
+  display: flex; justify-content: center; gap: 80px; flex-wrap: wrap;
+}
+.stat { text-align: center; }
+.stat-n {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.85rem; font-weight: 700; color: var(--gold-light);
+  display: block; line-height: 1; margin-bottom: 5px;
+}
+.stat-l { font-size: .66rem; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.42); }
+
+/* SECTIONS */
+.sec { padding: 92px 64px; }
+.sec.cream { background: var(--cream); }
+.eyebrow {
+  display: block; font-size: .63rem; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--gold); font-weight: 600; margin-bottom: 13px;
+}
+.sec-h {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.55rem, 2.8vw, 2.4rem);
+  font-weight: 800; line-height: 1.1; letter-spacing: -.7px;
+  color: var(--ink); margin-bottom: 52px;
+}
+.sec-h.c { text-align: center; }
+
+/* STEPS */
+.steps-wrap { max-width: 980px; margin: 0 auto; }
+.steps-grid {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 1px; background: var(--border);
+  border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+}
+.step-card {
+  background: var(--white); padding: 42px 34px;
+  transition: background .25s;
+}
+.step-card:hover { background: var(--cream); }
+.step-top { display: flex; align-items: center; gap: 13px; margin-bottom: 20px; }
+.step-num {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: var(--ink); color: var(--gold-light);
+  font-family: 'Playfair Display', serif;
+  font-size: .86rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.step-tag {
+  font-size: .6rem; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--gold); font-weight: 600;
+  background: var(--gold-pale); padding: 3px 10px; border-radius: 100px;
+}
+.step-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.02rem; font-weight: 700; margin-bottom: 9px; color: var(--ink);
+}
+.step-card p { font-size: .81rem; color: var(--ink-light); line-height: 1.76; }
+
+/* PREVIEW */
+.prev-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+  align-items: center; max-width: 1080px; margin: 0 auto;
+}
+.prev-text .sec-h { margin-bottom: 16px; }
+.prev-text p { color: var(--ink-light); font-size: .87rem; line-height: 1.87; margin-bottom: 32px; }
+.cv-mock {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 12px; padding: 38px;
+  box-shadow: 0 20px 60px rgba(26,24,20,0.09); position: relative;
+}
+.cv-mock::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: linear-gradient(90deg, var(--ink), var(--green));
+  border-radius: 12px 12px 0 0;
+}
+.cm-name { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 800; color: var(--ink); margin-bottom: 3px; }
+.cm-title { font-size: .66rem; color: var(--ink-light); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 18px; }
+.cm-div { height: 1px; background: var(--border); margin-bottom: 18px; }
+.cm-lbl { font-size: .57rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 9px; display: block; }
+.cm-ln { height: 5px; background: var(--border); border-radius: 100px; margin-bottom: 6px; }
+.cm-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.cm-tag {
+  background: var(--gold-pale); border: 1px solid rgba(201,168,76,.28);
+  padding: 3px 10px; border-radius: 100px;
+  font-size: .58rem; color: var(--green); font-weight: 500;
+}
+.w90{width:90%}.w75{width:75%}.w60{width:60%}.w50{width:50%}.w85{width:85%}
+
+/* FEATURES */
+.feat-grid {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 24px; max-width: 1080px; margin: 0 auto;
+}
+.feat-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 12px; padding: 32px 26px;
+  transition: box-shadow .25s, transform .25s;
+}
+.feat-card:hover { box-shadow: 0 10px 36px rgba(26,24,20,0.07); transform: translateY(-2px); }
+.feat-icon {
+  width: 40px; height: 40px; border-radius: 9px;
+  background: var(--ink); display: flex; align-items: center; justify-content: center;
+  font-size: 1.05rem; margin-bottom: 16px;
+}
+.feat-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: .96rem; font-weight: 700; margin-bottom: 8px; color: var(--ink);
+}
+.feat-card p { font-size: .8rem; color: var(--ink-light); line-height: 1.78; }
+
+/* PRICING */
+.price-wrap { max-width: 940px; margin: 0 auto; }
+.price-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.pc {
+  background: var(--white); border: 1.5px solid var(--border);
+  border-radius: 13px; padding: 36px 26px;
+  position: relative; transition: box-shadow .25s;
+}
+.pc:hover { box-shadow: 0 10px 36px rgba(26,24,20,0.08); }
+.pc.feat { background: var(--ink); border-color: var(--ink); }
+.pop {
+  position: absolute; top: -11px; left: 50%; transform: translateX(-50%);
+  background: var(--gold); color: var(--ink);
+  font-size: .56rem; font-weight: 700; letter-spacing: 2px;
+  padding: 4px 15px; border-radius: 100px;
+  text-transform: uppercase; white-space: nowrap;
+}
+.p-tier {
+  font-size: .6rem; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--gold); font-weight: 600; margin-bottom: 14px; display: block;
+}
+.pc.feat .p-tier { color: var(--gold-light); }
+.p-akz {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.85rem; font-weight: 800; color: var(--ink);
+  display: block; line-height: 1; margin-bottom: 4px;
+}
+.pc.feat .p-akz { color: var(--white); }
+.p-usd { font-size: .73rem; color: var(--ink-light); margin-bottom: 16px; display: block; }
+.pc.feat .p-usd { color: rgba(255,255,255,.45); }
+.p-desc {
+  font-size: .77rem; color: var(--ink-light); line-height: 1.65;
+  margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+}
+.pc.feat .p-desc { color: rgba(255,255,255,.55); border-color: rgba(255,255,255,.1); }
+.p-list { list-style: none; margin-bottom: 26px; }
+.p-list li {
+  font-size: .78rem; color: var(--ink-light);
+  padding: 6px 0; border-bottom: 1px solid var(--border);
+  display: flex; gap: 9px; align-items: flex-start;
+}
+.pc.feat .p-list li { color: rgba(255,255,255,.7); border-color: rgba(255,255,255,.09); }
+.p-list li::before { content: '✓'; color: var(--green); font-size: .73rem; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+.pc.feat .p-list li::before { color: var(--gold-light); }
+.btn-p {
+  display: block; text-align: center;
+  background: var(--ink); color: var(--white);
+  padding: 11px 18px; border-radius: 7px;
+  font-size: .8rem; font-weight: 500;
+  text-decoration: none; border: none; cursor: pointer;
+  transition: background .2s; width: 100%;
+  font-family: 'DM Sans', sans-serif;
+}
+.btn-p:hover { background: var(--green); }
+.pc.feat .btn-p { background: var(--gold); color: var(--ink); }
+.pc.feat .btn-p:hover { background: var(--gold-light); }
+.price-note { text-align: center; font-size: .69rem; color: var(--ink-light); margin-top: 16px; }
+
+/* CONTACT */
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1.75fr; gap: 68px;
+  max-width: 1080px; margin: 0 auto; align-items: start;
+}
+.cl .sec-h { margin-bottom: 14px; }
+.cl > p { color: var(--ink-light); font-size: .85rem; line-height: 1.86; margin-bottom: 34px; }
+.c-items { display: flex; flex-direction: column; gap: 16px; }
+.c-item { display: flex; align-items: flex-start; gap: 13px; }
+.c-ico {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: var(--cream); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: .9rem; flex-shrink: 0;
+}
+.c-lbl { font-size: .6rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-light); display: block; margin-bottom: 2px; }
+.c-val { font-size: .83rem; color: var(--ink); }
+.c-val a { color: var(--ink); text-decoration: none; transition: color .2s; }
+.c-val a:hover { color: var(--green); }
+
+/* FORM */
+.form-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 14px; padding: 44px 40px;
+  box-shadow: 0 8px 36px rgba(26,24,20,0.06);
+}
+.form-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem; font-weight: 800; color: var(--ink); margin-bottom: 5px;
+}
+.form-card > p { font-size: .78rem; color: var(--ink-light); margin-bottom: 28px; }
+.fg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.fg { display: flex; flex-direction: column; gap: 5px; }
+.fg.full { grid-column: 1/-1; }
+.fg label {
+  font-size: .6rem; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--ink-light); font-weight: 600;
+}
+.fg input, .fg select, .fg textarea {
+  background: var(--cream); border: 1.5px solid var(--border);
+  border-radius: 8px; padding: 10px 13px;
+  color: var(--ink); font-family: 'DM Sans', sans-serif;
+  font-size: .83rem; outline: none; width: 100%;
+  transition: border-color .2s, background .2s; appearance: none;
+}
+.fg input::placeholder, .fg textarea::placeholder { color: rgba(107,101,96,.45); }
+.fg input:focus, .fg select:focus, .fg textarea:focus {
+  border-color: var(--ink); background: var(--white);
+}
+.fg select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='7'%3E%3Cpath d='M1 1l4.5 4.5L10 1' stroke='%236B6560' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 13px center; padding-right: 34px; cursor: pointer;
+}
+.fg select option { background: #FAF8F4; }
+.fg textarea { resize: vertical; min-height: 92px; }
+.cb-lbl { font-size: .6rem; letter-spacing: 2px; text-transform: uppercase; color: var(--ink-light); font-weight: 600; margin-bottom: 6px; display: block; }
+.cb-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.cb-item { display: flex; align-items: center; gap: 7px; cursor: pointer; }
+.cb-item input[type="checkbox"] {
+  appearance: none; width: 15px; height: 15px;
+  border: 1.5px solid var(--border-s); border-radius: 4px;
+  background: var(--cream); cursor: pointer;
+  transition: all .15s; flex-shrink: 0; padding: 0;
+}
+.cb-item input[type="checkbox"]:checked {
+  background: var(--ink); border-color: var(--ink);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='7'%3E%3Cpath d='M1 3.5l2.5 2.5 4.5-5' stroke='%23E8C97A' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: center;
+}
+.cb-item span { font-size: .78rem; color: var(--ink-light); }
+.f-foot { margin-top: 24px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.btn-submit {
+  background: var(--ink); color: var(--white);
+  padding: 12px 30px; border-radius: 7px;
+  font-size: .85rem; font-weight: 500;
+  border: none; cursor: pointer;
+  transition: background .2s, transform .15s;
+  white-space: nowrap; font-family: 'DM Sans', sans-serif;
+}
+.btn-submit:hover { background: var(--green); transform: translateY(-1px); }
+.f-note { font-size: .7rem; color: var(--ink-light); line-height: 1.6; }
+.f-err { border-color: #B03A2E !important; background: #FEF9F8 !important; }
+.form-ok { display: none; text-align: center; padding: 36px 16px; }
+.ok-icon {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--cream); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; margin: 0 auto 18px;
+}
+.form-ok h4 { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 800; margin-bottom: 9px; }
+.form-ok p { font-size: .8rem; color: var(--ink-light); line-height: 1.75; }
+
+/* CTA */
+.cta {
+  background: var(--ink); padding: 94px 64px; text-align: center;
+}
+.cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.75rem, 3.5vw, 2.9rem); font-weight: 800;
+  color: var(--white); letter-spacing: -.7px; margin-bottom: 12px;
+}
+.cta h2 em { font-style: italic; color: var(--gold-light); }
+.cta p { color: rgba(255,255,255,.45); font-size: .88rem; margin-bottom: 38px; }
+.btn-gold {
+  background: var(--gold); color: var(--ink);
+  padding: 13px 36px; border-radius: 7px;
+  font-size: .88rem; font-weight: 600;
+  text-decoration: none; transition: background .2s, transform .15s;
+  display: inline-block; border: none; cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+}
+.btn-gold:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+/* FOOTER */
+footer {
+  background: var(--cream); border-top: 1px solid var(--border);
+  padding: 28px 64px;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 14px;
+}
+.fl { display: flex; align-items: center; gap: 9px; text-decoration: none; }
+.flm {
+  width: 28px; height: 28px; border-radius: 6px;
+  background: var(--ink); display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif; font-size: .7rem; font-weight: 700; color: var(--gold-light);
+}
+.fl span { font-family: 'Playfair Display', serif; font-size: .86rem; font-weight: 700; color: var(--ink); }
+.flinks { display: flex; gap: 22px; flex-wrap: wrap; }
+.flinks a { font-size: .73rem; color: var(--ink-light); text-decoration: none; transition: color .2s; }
+.flinks a:hover { color: var(--ink); }
+.fcopy { font-size: .7rem; color: var(--ink-light); }
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  nav{padding:0 22px;} nav ul{display:none;}
+  .sec{padding:62px 26px;}
+  .stats-bar{gap:36px;padding:34px 26px;}
+  .steps-grid,.feat-grid,.price-grid{grid-template-columns:1fr;}
+  .prev-grid,.contact-grid{grid-template-columns:1fr;gap:42px;}
+  .fg-grid{grid-template-columns:1fr;}
+  .form-card{padding:26px 20px;}
+  .cta{padding:70px 26px;}
+  footer{flex-direction:column;text-align:center;padding:26px;}
+  .flinks{justify-content:center;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-mark">CC</div>
+    <div class="logo-name">Caos Criativo <span>Studio</span></div>
+  </a>
+  <ul>
+    <li><a href="#processo">Processo</a></li>
+    <li><a href="#recursos">Recursos</a></li>
+    <li><a href="#precos">Preços</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="#contacto" class="nav-btn">Criar CV</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">Currículo profissional · Compatível ATS</div>
+  <h1>O teu CV que abre<br><em>portas de verdade.</em></h1>
+  <p class="hero-sub">Elaboramos currículos corporativos de alto impacto, pensados para passar nos filtros ATS e impressionar quem recruta — em menos de 24 horas.</p>
+  <div class="hero-btns">
+    <a href="#contacto" class="btn-dark">Solicitar o meu CV</a>
+    <a href="#processo" class="btn-out">Ver como funciona</a>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat"><span class="stat-n">+2.400</span><div class="stat-l">CVs elaborados</div></div>
+  <div class="stat"><span class="stat-n">98%</span><div class="stat-l">Aprovação ATS</div></div>
+  <div class="stat"><span class="stat-n">24h</span><div class="stat-l">Entrega máxima</div></div>
+  <div class="stat"><span class="stat-n">4.9★</span><div class="stat-l">Avaliação clientes</div></div>
+</div>
+
+<!-- PROCESSO -->
+<section class="sec cream" id="processo">
+  <div class="steps-wrap">
+    <span class="eyebrow" style="text-align:center">Processo</span>
+    <h2 class="sec-h c">3 passos. CV na tua caixa de entrada.</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-top">
+          <div class="step-num">01</div>
+          <span class="step-tag">~2 minutos</span>
+        </div>
+        <h3>Preenches o formulário</h3>
+        <p>Indicas os teus dados, experiência profissional, área de atuação e objetivo de carreira. Simples e directo.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-top">
+          <div class="step-num">02</div>
+          <span class="step-tag">Até 24h úteis</span>
+        </div>
+        <h3>Estruturamos o teu perfil</h3>
+        <p>A nossa equipa organiza o conteúdo com foco em ATS, impacto visual e posicionamento estratégico.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-top">
+          <div class="step-num">03</div>
+          <span class="step-tag">Por email</span>
+        </div>
+        <h3>Recebes o CV pronto</h3>
+        <p>Ficheiro PDF e Word na tua caixa de entrada, prontos a enviar. Revisões incluídas até ficares satisfeito.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREVIEW -->
+<section class="sec">
+  <div class="prev-grid">
+    <div class="prev-text">
+      <span class="eyebrow">Resultado</span>
+      <h2 class="sec-h">Design que comunica.<br>Conteúdo que converte.</h2>
+      <p>Cada CV é construído com uma estrutura estratégica: headline poderosa, métricas de impacto, palavras-chave ATS integradas e layout que destaca o essencial ao primeiro olhar de um recrutador.</p>
+      <a href="#contacto" class="btn-dark">Quero o meu CV assim</a>
+    </div>
+    <div class="cv-mock">
+      <div class="cm-name">Maria Santos</div>
+      <div class="cm-title">Gestora de RH Sénior · Luanda, Angola</div>
+      <div class="cm-div"></div>
+      <span class="cm-lbl">Resumo Profissional</span>
+      <div class="cm-ln w90"></div>
+      <div class="cm-ln w85"></div>
+      <div class="cm-ln w60"></div>
+      <div style="height:16px"></div>
+      <span class="cm-lbl">Experiência</span>
+      <div class="cm-ln w75"></div>
+      <div class="cm-ln w90"></div>
+      <div class="cm-ln w50"></div>
+      <div style="height:16px"></div>
+      <span class="cm-lbl">Competências</span>
+      <div class="cm-tags">
+        <span class="cm-tag">Gestão de Talento</span>
+        <span class="cm-tag">ATS Strategy</span>
+        <span class="cm-tag">Recrutamento</span>
+        <span class="cm-tag">Leadership</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECURSOS -->
+<section class="sec cream" id="recursos">
+  <span class="eyebrow" style="text-align:center">Recursos</span>
+  <h2 class="sec-h c">Tudo para te destacares.</h2>
+  <div class="feat-grid">
+    <div class="feat-card"><div class="feat-icon">🎯</div><h3>Otimização ATS</h3><p>Estrutura e palavras-chave estratégicas para passar pelos filtros automáticos dos sistemas de recrutamento modernos.</p></div>
+    <div class="feat-card"><div class="feat-icon">⚡</div><h3>Entrega Rápida</h3><p>Recebes o CV em PDF e Word dentro de 24h úteis após o envio do formulário. Urgente disponível em 12h.</p></div>
+    <div class="feat-card"><div class="feat-icon">✏️</div><h3>Revisões Incluídas</h3><p>Não ficaste 100% satisfeito? Revisões ilimitadas nos pacotes Pro e Premium até o resultado ser perfeito.</p></div>
+    <div class="feat-card"><div class="feat-icon">🌍</div><h3>PT, EN e Bilingue</h3><p>Português angolano, europeu, brasileiro ou inglês — adaptamos ao idioma e ao mercado pretendido.</p></div>
+    <div class="feat-card"><div class="feat-icon">💼</div><h3>Todas as Áreas</h3><p>De RH a tecnologia, finanças, direito, saúde ou gestão executiva — sabemos posicionar cada perfil.</p></div>
+    <div class="feat-card"><div class="feat-icon">🔒</div><h3>Total Privacidade</h3><p>Os teus dados são usados exclusivamente para o CV e nunca partilhados com terceiros. Garantido.</p></div>
+  </div>
+</section>
+
+<!-- PREÇOS -->
+<section class="sec" id="precos">
+  <div class="price-wrap">
+    <span class="eyebrow" style="text-align:center">Preços</span>
+    <h2 class="sec-h c">Transparência total. Sem surpresas.</h2>
+    <div class="price-grid">
+
+      <div class="pc">
+        <span class="p-tier">Simples</span>
+        <span class="p-akz">3.000 Akz</span>
+        <span class="p-usd">≈ $3,26 USD · Pagamento único</span>
+        <p class="p-desc">Para quem precisa de um CV limpo, funcional e compatível com ATS rapidamente.</p>
+        <ul class="p-list">
+          <li>CV em PDF</li>
+          <li>Otimização ATS básica</li>
+          <li>1 revisão incluída</li>
+          <li>Entrega em 48h</li>
+        </ul>
+        <button class="btn-p" onclick="pickPlan('Simples — 3.000 Akz (~$3,26 USD)')">Começar</button>
+      </div>
+
+      <div class="pc feat">
+        <div class="pop">Mais popular</div>
+        <span class="p-tier">Pro</span>
+        <span class="p-akz">10.000 Akz</span>
+        <span class="p-usd">≈ $10,87 USD · Pagamento único</span>
+        <p class="p-desc">CV estratégico com carta de apresentação e LinkedIn otimizado.</p>
+        <ul class="p-list">
+          <li>CV em PDF + Word</li>
+          <li>Otimização ATS avançada</li>
+          <li>Carta de apresentação</li>
+          <li>Headline LinkedIn</li>
+          <li>3 revisões incluídas</li>
+          <li>Entrega em 24h</li>
+        </ul>
+        <button class="btn-p" onclick="pickPlan('Pro — 10.000 Akz (~$10,87 USD)')">Escolher Pro</button>
+      </div>
+
+      <div class="pc">
+        <span class="p-tier">Premium</span>
+        <span class="p-akz">20.000 Akz</span>
+        <span class="p-usd">≈ $21,74 USD · Pagamento único</span>
+        <p class="p-desc">Perfil executivo completo para liderança sénior e cargos de alta direcção.</p>
+        <ul class="p-list">
+          <li>CV executivo PDF + Word</li>
+          <li>Carta de apresentação</li>
+          <li>Perfil LinkedIn completo</li>
+          <li>Revisões ilimitadas</li>
+          <li>Entrega em 24h</li>
+        </ul>
+        <button class="btn-p" onclick="pickPlan('Premium — 20.000 Akz (~$21,74 USD)')">Escolher Premium</button>
+      </div>
+
+    </div>
+    <p class="price-note">* Conversão USD indicativa com base na taxa de câmbio actual (~920 Akz/USD). Pode variar.</p>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="sec cream" id="contacto">
+  <div class="contact-grid">
+
+    <div class="cl">
+      <span class="eyebrow">Contacto</span>
+      <h2 class="sec-h">Vamos construir o teu próximo passo?</h2>
+      <p>Preenche o formulário e diz-nos o que precisas. Respondemos em menos de 24 horas úteis com tudo pronto a avançar.</p>
+      <div class="c-items">
+        <div class="c-item">
+          <div class="c-ico">✉️</div>
+          <div>
+            <span class="c-lbl">Email</span>
+            <div class="c-val"><a href="mailto:caos.criativo@hotmail.com">caos.criativo@hotmail.com</a></div>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">⏱</div>
+          <div>
+            <span class="c-lbl">Resposta em</span>
+            <div class="c-val">Menos de 24h úteis</div>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">🌍</div>
+          <div>
+            <span class="c-lbl">Atendemos</span>
+            <div class="c-val">Angola, Portugal, Brasil e PALOP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h3>Formulário de Elaboração de CV</h3>
+      <p>Preenche os campos e receberás o teu CV profissional por email em até 24h úteis.</p>
+
+      <div id="cv-form">
+        <div class="fg-grid">
+          <div class="fg">
+            <label>Nome Completo *</label>
+            <input type="text" id="f-nome" placeholder="Ex: João António Silva">
+          </div>
+          <div class="fg">
+            <label>Email *</label>
+            <input type="email" id="f-email" placeholder="email@exemplo.com">
+          </div>
+          <div class="fg">
+            <label>Telemóvel / WhatsApp</label>
+            <input type="tel" id="f-tel" placeholder="+244 9XX XXX XXX">
+          </div>
+          <div class="fg">
+            <label>Localização Actual *</label>
+            <input type="text" id="f-local" placeholder="Ex: Luanda, Angola">
+          </div>
+          <div class="fg full">
+            <label>Área Profissional *</label>
+            <select id="f-area">
+              <option value="" disabled selected>Selecciona a tua área</option>
+              <option>Recursos Humanos</option>
+              <option>Tecnologia / TI</option>
+              <option>Marketing &amp; Comunicação</option>
+              <option>Finanças &amp; Contabilidade</option>
+              <option>Saúde &amp; Medicina</option>
+              <option>Direito &amp; Jurídico</option>
+              <option>Engenharia</option>
+              <option>Educação &amp; Formação</option>
+              <option>Vendas &amp; Comercial</option>
+              <option>Operações &amp; Logística</option>
+              <option>Design &amp; Criativo</option>
+              <option>Gestão &amp; Administração</option>
+              <option>Petróleo &amp; Gás</option>
+              <option>Outra</option>
+            </select>
+          </div>
+          <div class="fg full">
+            <label>Cargo / Função Actual ou Pretendida *</label>
+            <input type="text" id="f-cargo" placeholder="Ex: Gestor de Recursos Humanos Sénior">
+          </div>
+          <div class="fg">
+            <label>Anos de Experiência *</label>
+            <select id="f-exp">
+              <option value="" disabled selected>Selecciona</option>
+              <option>Sem experiência (Recém-formado)</option>
+              <option>Menos de 1 ano</option>
+              <option>1 – 3 anos</option>
+              <option>3 – 5 anos</option>
+              <option>5 – 10 anos</option>
+              <option>Mais de 10 anos</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Nível de Escolaridade *</label>
+            <select id="f-escolaridade">
+              <option value="" disabled selected>Selecciona</option>
+              <option>Ensino Secundário</option>
+              <option>Licenciatura</option>
+              <option>Pós-Graduação</option>
+              <option>Mestrado</option>
+              <option>Doutoramento</option>
+              <option>MBA</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Pacote Pretendido *</label>
+            <select id="f-pacote">
+              <option value="" disabled selected>Selecciona</option>
+              <option value="Simples — 3.000 Akz (~$3,26 USD)">Simples — 3.000 Akz (~$3,26 USD)</option>
+              <option value="Pro — 10.000 Akz (~$10,87 USD)">Pro — 10.000 Akz (~$10,87 USD)</option>
+              <option value="Premium — 20.000 Akz (~$21,74 USD)">Premium — 20.000 Akz (~$21,74 USD)</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Idioma do CV *</label>
+            <select id="f-idioma">
+              <option value="" disabled selected>Selecciona</option>
+              <option>Português (Angola / Portugal)</option>
+              <option>Português Brasileiro</option>
+              <option>Inglês</option>
+              <option>Bilingue (PT + EN)</option>
+            </select>
+          </div>
+
+          <div class="fg full" style="gap:7px">
+            <span class="cb-lbl">Adicionais (incluídos nos pacotes Pro e Premium)</span>
+            <div class="cb-row">
+              <label class="cb-item"><input type="checkbox" id="cb-carta"><span>Carta de Apresentação</span></label>
+              <label class="cb-item"><input type="checkbox" id="cb-linkedin"><span>Perfil LinkedIn</span></label>
+              <label class="cb-item"><input type="checkbox" id="cb-urgente"><span>Entrega Urgente (12h)</span></label>
+            </div>
+          </div>
+
+          <div class="fg full">
+            <label>Resumo de Experiência / Informação Adicional</label>
+            <textarea id="f-info" placeholder="Descreve as tuas principais experiências, conquistas, empresas onde trabalhaste ou qualquer informação relevante para o teu CV..."></textarea>
+          </div>
+        </div>
+
+        <div class="f-foot">
+          <button class="btn-submit" onclick="enviarCV()">Enviar Pedido →</button>
+          <p class="f-note">Receberás confirmação em <strong>caos.criativo@hotmail.com</strong><br>em menos de 2 horas.</p>
+        </div>
+      </div>
+
+      <div class="form-ok" id="form-ok">
+        <div class="ok-icon">✓</div>
+        <h4>Pedido recebido com sucesso!</h4>
+        <p>Entraremos em contacto via<br><strong>caos.criativo@hotmail.com</strong><br>em menos de 24 horas úteis.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Pronto para o <em>próximo nível?</em></h2>
+  <p>Mais de 2.400 profissionais já têm um CV que abre portas. O teu é o próximo.</p>
+  <a href="#contacto" class="btn-gold">Criar o meu CV agora</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#" class="fl">
+    <div class="flm">CC</div>
+    <span>Caos Criativo</span>
+  </a>
+  <div class="flinks">
+    <a href="#processo">Processo</a>
+    <a href="#recursos">Recursos</a>
+    <a href="#precos">Preços</a>
+    <a href="mailto:caos.criativo@hotmail.com">caos.criativo@hotmail.com</a>
+  </div>
+  <span class="fcopy">© 2024 Caos Criativo. Todos os direitos reservados.</span>
+</footer>
+
+<script>
+function pickPlan(plan) {
+  const s = document.getElementById('f-pacote');
+  for (let i = 0; i < s.options.length; i++) {
+    if (s.options[i].value === plan) { s.selectedIndex = i; break; }
+  }
+  document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+}
+
+function enviarCV() {
+  const req = ['f-nome','f-email','f-local','f-area','f-cargo','f-exp','f-escolaridade','f-pacote','f-idioma'];
+  let ok = true;
+  req.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el.value.trim()) { el.classList.add('f-err'); ok = false; }
+    else el.classList.remove('f-err');
+  });
+  if (!ok) {
+    document.querySelector('.f-err')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
+
+  const g = id => document.getElementById(id).value;
+  const cb = id => document.getElementById(id).checked ? 'Sim' : 'Não';
+
+  const subject = encodeURIComponent(`Pedido CV — ${g('f-nome')} — ${g('f-pacote')}`);
+  const body = encodeURIComponent(
+`NOVO PEDIDO DE ELABORAÇÃO DE CV — CAOS CRIATIVO
+================================================
+
+DADOS PESSOAIS
+Nome: ${g('f-nome')}
+Email: ${g('f-email')}
+Telemóvel: ${g('f-tel') || 'N/A'}
+Localização: ${g('f-local')}
+
+INFORMAÇÃO PROFISSIONAL
+Área: ${g('f-area')}
+Cargo / Função: ${g('f-cargo')}
+Anos de Experiência: ${g('f-exp')}
+Escolaridade: ${g('f-escolaridade')}
+
+SERVIÇO PRETENDIDO
+Pacote: ${g('f-pacote')}
+Idioma do CV: ${g('f-idioma')}
+Carta de Apresentação: ${cb('cb-carta')}
+Perfil LinkedIn: ${cb('cb-linkedin')}
+Entrega Urgente (12h): ${cb('cb-urgente')}
+
+INFORMAÇÃO ADICIONAL
+${g('f-info') || 'N/A'}
+
+================================================
+Enviado via formulário caoscriativo.com`
+  );
+
+  window.location.href = `mailto:caos.criativo@hotmail.com?subject=${subject}&body=${body}`;
+
+  setTimeout(() => {
+    document.getElementById('cv-form').style.display = 'none';
+    document.getElementById('form-ok').style.display = 'block';
+  }, 600);
+}
+
+document.querySelectorAll('.fg input,.fg select,.fg textarea').forEach(el => {
+  el.addEventListener('input', () => el.classList.remove('f-err'));
+  el.addEventListener('change', () => el.classList.remove('f-err'));
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t && a.getAttribute('href') !== '#') { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+  });
+});
+</script>
+</body>
+</html>
